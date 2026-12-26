@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "cards": [
+    {
+      "id": "01",
+      "hash": "fa8ad17df10de2965f44f22e6c51f1cef74d3120b5c9b51b45c93337572ff19c",
+      "status": "active",
+      "expires": null
+    },
+    {
+      "id": "02",
+      "hash": "ae46dc14a46e77d108406d545957e27af943db5e94255c442afc2ebc9af42149",
+      "status": "active",
+      "expires": null
+    },
+    {
+      "id": "03",
+      "hash": "1f0c464fd04acdc2b0b5a21c10127b85938aafa44960ef0a7b8f89c118399d74",
+      "status": "active",
+      "expires": null
+    }
+  ]
+}
